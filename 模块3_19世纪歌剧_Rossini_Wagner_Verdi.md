@@ -3,14 +3,6 @@
 > **对应范围**: 教科书 p.434-435, 440-444, 447, 450-461 | NAWM 149, 153, 154
 > **预计学习时间**: 2小时
 
-### 听力链接（Listening Links）— 登录学校 D2L 后打开
-
-| NAWM | 作品 | Animated 视频（带幻灯片讲解） |
-|------|------|--------------------------|
-| **149** | Rossini: Una voce poco fa | [Animated Rossini Aria](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4343586) |
-| **153** | Wagner: Tristan und Isolde | [NAWM 153 Libretto & Translation](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=content&rcode=Mac-3988254)（无 Animated 视频，仅歌词翻译） |
-| **154** | Verdi: La traviata, Act III | [Animated Verdi Duet](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4346641) |
-
 ---
 
 ## 一、19世纪歌剧的大背景
@@ -52,6 +44,25 @@ Scena    → Tempo d'attacco → Cantabile    → Tempo di mezzo  → Cabaletta
 ## 三、Rossini 罗西尼
 
 ### ★ NAWM 149: Rossini - Il barbiere di Siviglia（塞维利亚理发师 / The Barber of Seville）, "Una voce poco fa"
+
+> 听力链接：[Animated Rossini Aria](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4343586)（登录 D2L 后打开）
+
+### 考试听力攻略：按下播放后你要抓什么？
+
+> **秒判标志**：**一个女高音**独自唱意大利语 + 管弦乐伴奏 + 听起来**很开心、很自信** → 就是这首。
+>
+> **边听边抓这3点（够拿分了）**：
+> 1. **前半段（慢板/Cantabile）**：女高音唱得很优美、抒情，速度较慢 → 她在说"Lindoro是我的"
+> 2. **后半段（快板/Cabaletta）**：突然变快变活泼！她越唱越激动 → 她在说"我表面温顺但其实是毒蛇"
+> 3. **越来越强**：同一段旋律重复，但每次**音量更大、乐器更多、越来越疯狂** → 这就是**罗西尼式渐强（Rossini crescendo）**
+>
+> **和 Mozart Don Giovanni（NAWM 127）怎么分？** 两首都是意大利语歌剧：
+> - Rossini = **一个女高音独唱**，从慢到快，越来越嗨
+> - Mozart = **多个角色轮流唱**（独唱→三重唱→宣叙调），有对话感
+>
+> **和 Verdi（NAWM 154）怎么分？**
+> - Rossini = 喜剧感、华丽、女高音**独唱**
+> - Verdi = 悲剧感、朴素、男女**二重唱** + 拨弦伴奏
 
 ### 基本信息
 | 项目 | 内容 |
@@ -114,6 +125,19 @@ Scena    → Tempo d'attacco → Cantabile    → Tempo di mezzo  → Cabaletta
 
 ### ★ NAWM 153: Wagner - Tristan und Isolde（特里斯坦与伊索尔德）, Prelude（前奏曲）and Conclusion of Act I
 
+> 听力链接：[NAWM 153 Libretto & Translation](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=content&rcode=Mac-3988254)（无 Animated 视频，仅歌词翻译；登录 D2L 后打开）
+
+### 考试听力攻略：按下播放后你要抓什么？
+
+> **秒判标志**：**管弦乐非常厚重** + 和声听起来**很紧张、很渴望，但永远不解决** + 如果有唱的部分是**德语** → 就是这首。
+>
+> **边听边抓这3点（够拿分了）**：
+> 1. **开头**：弦乐轻轻拉出一个不和谐的和弦，感觉在"叹气"→ 这就是**特里斯坦和弦（Tristan Chord）**，永远在渴望但不满足
+> 2. **整体感觉**：音乐**从不停下来**，没有明确的段落划分，一直在流动 → 这就是 Wagner 的"无尽旋律"，和意大利歌剧（有咏叹调→宣叙调段落感）完全不同
+> 3. **管弦乐是主角**：不像 Rossini/Verdi 那样歌手是主角，这里**管弦乐承载了大部分叙事**
+>
+> **考试秘诀**：如果听到管弦乐很厚、和声很浓、德语、没有明确段落 → 直接选 NAWM 153 Wagner。这是12首里**唯一用德语唱的歌剧**。
+
 ### 基本信息
 | 项目 | 内容 |
 |------|------|
@@ -154,6 +178,20 @@ Scena    → Tempo d'attacco → Cantabile    → Tempo di mezzo  → Cabaletta
 - 随世纪推移写的歌剧越来越少（但越来越精华）
 
 ### ★ NAWM 154: Verdi - La traviata（茶花女）, Act III, Scena and Duet
+
+> 听力链接：[Animated Verdi Duet](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4346641)（登录 D2L 后打开）
+
+### 考试听力攻略：按下播放后你要抓什么？
+
+> **秒判标志**：意大利语 + **男声和女声二重唱** + 中间有**弦乐拨弦（"噗噗噗"的声音）** → 就是这首。
+>
+> **边听边抓这4点（够拿分了）**：
+> 1. **开头（Scena/宣叙调）**：管弦乐很活跃，女声在激动地说话式的歌唱 → Violetta 得知 Alfredo 回来了
+> 2. **温柔二重唱 + 拨弦（Cantabile "Parigi, o cara"）**：突然变得很温柔，弦乐变成**拨弦**（用手指弹弦，"噗-噗-噗"的声音），男声先唱一段旋律，女声用**同样的旋律**跟着唱 → 这是全曲最美的段落
+> 3. **突然转折（Tempo di mezzo）**：Violetta 想站起来但突然**倒下**，音乐突然变暗变重 → 戏剧转折！她发现自己快死了
+> 4. **最后（Cabaletta）**：速度变快，Violetta 悲叹"这么年轻就要死"
+>
+> **考试秘诀**：听到拨弦伴奏（"噗噗噗"）+ 意大利语男女二重唱 → 直接选 NAWM 154 Verdi。拨弦是这首最独特的音效。
 
 ### 基本信息
 | 项目 | 内容 |

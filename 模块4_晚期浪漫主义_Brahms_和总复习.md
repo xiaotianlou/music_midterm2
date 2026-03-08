@@ -3,22 +3,6 @@
 > **对应范围**: 教科书 p.462-475, 483-490 | NAWM 160, 161
 > **预计学习时间**: 1.5小时（含总复习）
 
-### 听力链接（Listening Links）— 登录学校 D2L 后打开
-
-| NAWM | 作品 | Animated 视频（带幻灯片讲解） |
-|------|------|--------------------------|
-| **160** | Brahms: Symphony No. 4, Mvt 4 | [Animated Brahms Symphony 4](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4353532) |
-| **160 (EXTRA)** | Brahms: Symphony 4 Finale with Ostinato | [EXTRA: Brahms with Ostinato](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4353534) |
-
-> 注：NAWM 161（Brahms Piano Quintet）暂无 Animated 视频
-
-### 相关课堂录像（Lecture Recordings）
-
-| 日期 | 链接 |
-|------|------|
-| Mar 2 课堂 | [Mar 2 Lecture](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4358780) |
-| Mar 5 课堂 | [Mar 5 Lecture](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4358783) |
-
 ---
 
 ## 一、标题音乐（Program Music）vs. 绝对音乐（Absolute Music）之争（大辩论！）
@@ -72,6 +56,25 @@
 
 ## 三、★ NAWM 160: Brahms - Symphony No. 4（第四交响曲）, Fourth Movement（第四乐章）
 
+> 听力链接：[Animated Brahms Symphony 4](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4353532)（登录 D2L 后打开）
+> 额外链接：[EXTRA: Brahms with Ostinato 全程标注](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4353534)
+
+### 考试听力攻略：按下播放后你要抓什么？
+
+> **秒判标志**：管弦乐 + 三拍子 + 感觉**严肃、阴沉** + 你能感觉到有**一个短音型在反复出现** → 就是这首。
+>
+> **边听边抓这4点（够拿分了）**：
+> 1. **开头**：高音管乐吹出一个短短的上行音型（E→F#→G→A→A#→B），然后不同乐器开始轮流重复 → 这就是**固定音型（Ostinato）**
+> 2. **数拍子**："1-2-3, 1-2-3" → 三拍子，和 Eroica 一样，但气氛完全不同
+> 3. **中段变温柔**：有一段**长笛独奏**，旋律变得抒情，变成大调 → 这是第二主题区
+> 4. **整体感觉**：像一个模式不断变花样但底层逻辑始终在 → 这就是恰空（Chaconne）+ 展开性变奏（Developing variation）
+>
+> **和 Beethoven Eroica（NAWM 130）怎么分？** 两首都是管弦乐+三拍子：
+> - Eroica = 开头两个和弦"砰砰"→ 大提琴优美主题 → **降E大调，明亮辉煌**
+> - Brahms 4 = 开头是管乐的短音型 → 没有"砰砰" → **E小调，严肃阴沉**
+>
+> **强烈建议**：听 EXTRA 版本（标注了每次 Ostinato 出现的位置），能直观感受到固定音型在干什么。
+
 ### 基本信息
 | 项目 | 内容 |
 |------|------|
@@ -123,6 +126,20 @@
 ---
 
 ## 四、★ NAWM 161: Brahms - Quintet for Piano and Strings（钢琴弦乐五重奏）in F Minor, Op. 34, Mvt 1
+
+> 听力链接：暂无 Animated 视频
+> 相关课堂：[Mar 2 Lecture](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4358780) | [Mar 5 Lecture](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4358783)（登录 D2L 后打开）
+
+### 考试听力攻略：按下播放后你要抓什么？
+
+> **秒判标志**：听到**钢琴 + 弦乐一起演奏**（不是钢琴独奏！也不是整个管弦乐团！是几个人的小团体）→ 就是这首。
+>
+> **边听边抓这3点（够拿分了）**：
+> 1. **编制**：钢琴 + 两把小提琴 + 中提琴 + 大提琴 → 五个人的**室内乐（chamber music）**，声音比交响乐"小"很多，更亲密
+> 2. **感觉**：音乐从一个小动机开始，慢慢**生长（grow）**出越来越多的东西 → 这就是展开性变奏
+> 3. **调性**：F小调，比较暗淡
+>
+> **考试秘诀**：12首里**唯一**有钢琴+弦乐的室内乐组合。只要听到钢琴和几把弦乐一起（不是独奏不是交响乐）→ 直接选 NAWM 161。
 
 ### 基本信息
 | 项目 | 内容 |

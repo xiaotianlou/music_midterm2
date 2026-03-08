@@ -3,16 +3,6 @@
 > **对应范围**: 教科书 p.357-374 | NAWM 127, 129, 130
 > **预计学习时间**: 1.5-2小时
 
-### 听力链接（Listening Links）— 登录学校 D2L 后打开
-
-
-| NAWM    | 作品                                  | Animated 视频（带幻灯片讲解）                                                                                                                            |
-| ------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| **127** | Mozart: Don Giovanni, Act I         | [Anim1ated Don Giovanni](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4324700)        |
-| **129** | Beethoven: Pathétique Sonata, Mvt 1 | [Animated Beethoven Pathétique](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4327201) |
-| **130** | Beethoven: Eroica Symphony, Mvt 1   | [Animated Beethoven Eroica](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4327205)     |
-
-
 ---
 
 ## 一、Mozart 莫扎特 (1756-1791)
@@ -47,7 +37,30 @@
 
 ---
 
+> **🟡🟡🟡 你不会的考点 🟡🟡🟡**
+>
+> Don Giovanni 属于**喜歌剧（Opera buffa）**！虽然剧情有严肃/死人的部分，但体裁归类为 Opera buffa。记住：da Ponte 写的三部脚本（费加罗、Don Giovanni、Così fan tutte）**全是 Opera buffa**。
+
+---
+
+---
+
 ## 二、必考听力：NAWM 127 — Mozart: Don Giovanni, Act I, Scenes 1-2
+
+> 听力链接：[Animated Don Giovanni](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4324700)（登录 D2L 后打开）
+
+### 考试听力攻略：按下播放后你要抓什么？
+
+> **秒判标志**：一播放就听到**意大利语唱歌 + 管弦乐伴奏 + 多个角色轮流唱** → 就是这首。
+>
+> **边听边抓这5点（够拿分了）**：
+> 1. **开头**：一个男声（Leporello）独自唱，语气像在抱怨 → 这是**咏叹调（Aria）**
+> 2. **突然变紧张**：女声（Donna Anna）冲进来，和男声纠缠 → 变成**三重唱（Trio）**，注意人数从1变成2-3个
+> 3. **更紧张**：一个庄严的低音男声（Commendatore）加入，要决斗 → 还是三重唱，但调性变暗（D小调）
+> 4. **决斗后**：气氛变得沉重悲伤（F小调）→ 有人死了（Commendatore）
+> 5. **最后**：变成像说话一样的歌唱，节奏自由 → 这就是**宣叙调（Recitative）**
+>
+> **考试秘诀**：如果你能分辨出"Aria → Trio → Trio → Trio → Recitative"这个顺序，或者听到意大利语+多角色轮流唱+管弦乐，直接选 NAWM 127 Mozart Don Giovanni。
 
 ### 基本信息
 
@@ -62,6 +75,14 @@
 | ---------------- | ------------------------- | --------------------------------- |
 | **Leporello**    | Don Giovanni 的仆人（servant） | 跳跃性旋律（disjunct）+ 语言式（speech-like） |
 | **Don Giovanni** | 浪荡子（libertine）/主人         | 常**模仿（mimic）**其他角色的旋律             |
+
+---
+
+> **🟡🟡🟡 你不会的考点 🟡🟡🟡**
+>
+> **Leporello = Don Giovanni 的仆人**，开头独唱抱怨"伺候主人太累"的就是他。**Don Giovanni 爱模仿（mimic）其他角色的旋律**——他和谁对话就"借"谁的调来唱，体现他的伪装/欺骗本性。
+
+---
 | **Donna Anna**   | 贵族女子                      | 级进旋律（conjunct），激动时跳进（disjunct）    |
 | **Commendatore** | Donna Anna 的父亲/统领         | 庄严                                |
 
@@ -79,6 +100,14 @@
 
 
 ### 听辨关键
+
+---
+
+> **🟡🟡🟡 你不会的考点 🟡🟡🟡**
+>
+> NAWM 127 的结构顺序是 **咏叹调→三重唱→三重唱→三重唱→宣叙调**，记作 **"1-3-3-3-R"**（一首独唱开头，三段三重唱，最后宣叙调对话）。
+
+---
 
 - 从 **咏叹调（Aria）→ 三重唱（Trio）→ 三重唱 → 三重唱 → 宣叙调（Recitative）** 的连贯结构
 - 意大利语演唱
@@ -113,6 +142,20 @@
 
 ## 四、必考听力：NAWM 129 — Beethoven: "Pathétique" Sonata, Mvt 1
 
+> 听力链接：[Animated Beethoven Pathétique](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4327201)（登录 D2L 后打开）
+
+### 考试听力攻略：按下播放后你要抓什么？
+
+> **秒判标志**：一播放就听到**只有钢琴** + 开头**超级慢、超级沉重的和弦**（像在砸琴键）→ 就是这首。
+>
+> **边听边抓这4点（够拿分了）**：
+> 1. **开头0-30秒**：非常慢、严肃、沉重的和弦，一下一下的 → 这就是**慢板引子（Slow Introduction）**，记住这个声音！
+> 2. **突然加速**：猛烈爆发，快速的上下翻飞 → 进入**呈示部（Exposition）**，第一主题来了
+> 3. **中途又变慢了**：你会发现开头那个慢板引子的沉重和弦**又出现了** → 这是 Beethoven 的创新！引子素材会回来！
+> 4. **最后**：又听到引子的影子 → 尾声（Coda）里引子再次回响
+>
+> **考试秘诀**：钢琴独奏 + 开头慢且沉重 → 直接选 NAWM 129。和 Chopin（温柔）、Liszt（琶音哗哗哗）完全不同，Beethoven 开头像在生气。
+
 ### 基本信息
 
 - **乐器（instrument）**: 钢琴独奏（piano solo）
@@ -122,6 +165,14 @@
 - **时期**: 第一时期（First period）
 
 ### 奏鸣曲式（Sonata Form）回顾
+
+---
+
+> **🟡🟡🟡 你不会的考点 🟡🟡🟡**
+>
+> 奏鸣曲式的正确顺序是 **呈示部→展开部→再现部→尾声**，记作 **"呈-展-再-尾"** 或英文 **E-D-R-C**（Exposition → Development → Recapitulation → Coda）。
+
+---
 
 ```
 慢板引子            → [呈示部         → (引子再现) → 呈示部再现] → 展开部       → 再现部          → 尾声
@@ -158,6 +209,20 @@ Slow Introduction     Exposition                                  Development   
 ---
 
 ## 五、必考听力：NAWM 130 — Beethoven: "Eroica" Symphony, Mvt 1
+
+> 听力链接：[Animated Beethoven Eroica](https://avenue.cllmcmaster.ca/d2l/common/dialogs/quickLink/quickLink.d2l?ou=754083&type=lti&rCode=Mac-4327205)（登录 D2L 后打开）
+
+### 考试听力攻略：按下播放后你要抓什么？
+
+> **秒判标志**：一播放就听到**整个乐队砸两下** → 然后**大提琴**拉出一段优雅的旋律 → 就是这首。
+>
+> **边听边抓这4点（够拿分了）**：
+> 1. **开头前2秒**：全乐队"砰！砰！"两个干脆有力的和弦 → 这是标志！
+> 2. **紧接着**：大提琴（低沉温暖的弦乐声）奏出主题 → 这就是**第一主题**
+> 3. **数拍子**：试着数"1-2-3, 1-2-3" → 你会发现是**三拍子（triple）**，像华尔兹但更有力
+> 4. **整首很长**：展开部和尾声都特别长，一直在积累能量 → 第二时期精神（struggles and triumphs）
+>
+> **考试秘诀**：管弦乐 + 开头两个和弦 + 大提琴主题 + 三拍子 → 直接选 NAWM 130。注意和 Brahms 第四（也是管弦乐+三拍子）区分：Eroica 是降E大调，明亮辉煌；Brahms 是E小调，阴沉严肃。
 
 ### 基本信息
 
